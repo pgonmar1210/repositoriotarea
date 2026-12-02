@@ -1,0 +1,2 @@
+Hola, mi nombre es Pedro González Márquez y estoy haciendo 
+mi primera práctica de Git en la fecha de 27/11/2026
